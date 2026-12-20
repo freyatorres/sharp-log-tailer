@@ -1,0 +1,11 @@
+# freyatorres local ignores (2c0d8d)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+coverage.xml
+*.log
